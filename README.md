@@ -1,8 +1,8 @@
 # Hi, I'm Mridul Samadder 👋
 
-### 🚀 Full Stack Software Engineer | .NET & Laravel Expert
+### 🚀 Full Stack Software Engineer | .NET Expert
 
-Experienced Full Stack Developer with **more than 8 years** of professional experience in building scalable web & desktop applications. Proficient in **.NET ecosystem** (ASP.NET Core, Blazor, WPF) and **Laravel/PHP**, with strong expertise in database design, RESTful APIs, and modern frontend frameworks.
+Experienced Full Stack Developer with **more than 6 years** of professional experience in building scalable web & desktop applications. Proficient in **.NET ecosystem** (ASP.NET Core, Blazor, WPF), with strong expertise in database design, RESTful APIs, and modern frontend frameworks.
 
 ---
 
@@ -121,6 +121,6 @@ Centralized system for managing installation, maintenance contracts, and service
 
 <p align="left">
   <a href="mailto:mridulcs2012@gmail.com"><img src="https://img.shields.io/badge/Email-mridulcs2012%40gmail.com-blue?style=flat-square&logo=gmail" alt="Email"/></a>
-  <a href="https://github.com/mridulcsonline"><img src="https://img.shields.io/badge/GitHub-mridulcsonline-lightgrey?style=flat-square&logo=github" alt="GitHub"/></a>
+  <a href="https://github.com/mridulcs2012"><img src="https://img.shields.io/badge/GitHub-mridulcs2012-lightgrey?style=flat-square&logo=github" alt="GitHub"/></a>
   <a href="tel:+8801717477628"><img src="https://img.shields.io/badge/Phone-01717477628-green?style=flat-square" alt="Phone"/></a>
 </p>
