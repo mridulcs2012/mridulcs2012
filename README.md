@@ -97,7 +97,7 @@ Centralized system for managing installation, maintenance contracts, and service
 - Built scalable and secure backend architectures
 
 #### Web Developer — **Web Contact**  
-*January 2009 – December 2010 | Dhaka, Bangladesh* (2 Years)
+*January 2016 – April 2017 | Dhaka, Bangladesh* (2 Years)
 - Website development using **WordPress**, **HTML**, **CSS**, and **jQuery**
 - Custom theme design and UI/UX improvements
 
